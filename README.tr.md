@@ -1,8 +1,16 @@
-# İşe yarayan CLAUDE.md'nin iskeleti
+# CLAUDE.md Hazırlama Rehberi
 
-Sıfırdan Claude · Video 1'in eki
+**🇬🇧 English: [The CLAUDE.md Guide](README.md)**
 
-Bu dosya bir yazı değil, bir iskelet. Aşağıdakini kopyalayıp projenin köküne
+Claude Code'un projeni her oturumda baştan öğrenmesini bitiren dosyayı nasıl
+yazacağın. Gerçek projelerden 16 CLAUDE.md incelendi; buradaki her teknik iddia
+kurulu sürüme ve resmî dokümantasyona karşı doğrulandı.
+
+[@sifirdanclaude](https://instagram.com/sifirdanclaude) · Video 1'in eki
+
+---
+
+Bu bir yazı değil, bir iskelet. Aşağıdakini kopyalayıp projenin köküne
 `CLAUDE.md` olarak kaydedeceksin. Ama proje bölümünü **elle doldurmayacaksın** —
 o kısmı Claude'a yazdıracağız. Nedeni şu: elle yazdığın proje bilgisi ilk
 refactor'da eskir, Claude'un kendi okuyup çıkardığı bilgi ise projenin o anki
@@ -231,3 +239,7 @@ kurulu Claude Code **2.1.296**, `claude --help` çıktısı
 dontAsk, plan) ve resmî dokümantasyon —
 `code.claude.com/docs/en/memory`, `/permission-modes`, `/common-workflows`.
 Yıldız sayıları ve dosya boyutları aynı gün GitHub API'den okundu.
+
+---
+
+[@sifirdanclaude](https://instagram.com/sifirdanclaude) · Claude Code üzerine Türkçe seri.
